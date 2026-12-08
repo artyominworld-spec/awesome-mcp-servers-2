@@ -5,6 +5,7 @@
 
 ## Sponsors
 
+- [APUMIA Deterministic Verifier](https://github.com/apumiaaifund/apumia-mcp-server) - Single-call i128 zero-float financial, tax, escrow & compliance verifier (`apumia_verify`, endpoint: `https://apumia.space/mcp`) with W3C Ed25519 seals.
 <div align="center">
 <table>
   <tr>
